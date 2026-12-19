@@ -5,7 +5,7 @@ int main(){
     int sub;
     printf("enter a value :%d\n",a);
     printf("enter b value :%d\n",b);
-    sub = a+b;
+    sub = a-b;
     printf("sub is :%d",sub);
     return 0;
 }
